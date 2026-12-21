@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "gdn-prefix-scan"
+version = "0.1.0.dev0"
+description = "Ordered affine scans and narrow-row state chains for Gated DeltaNet"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["torch>=2.4"]
+classifiers = ["Private :: Do Not Upload"]
+
+[project.optional-dependencies]
+test = ["pytest>=8"]
+
+[tool.setuptools]
+packages = ["gdn_scan"]
+license-files = ["LICENSE", "NOTICE"]
+include-package-data = false
+
+[tool.setuptools.package-data]
+gdn_scan = ["kernels/*.cu", "kernels/*.cuh", "kernels/*.cc", "frozen.csv"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = ["gpu: requires explicit opt-in and a supported accelerator"]
+
+[tool.ruff]
+line-length = 100

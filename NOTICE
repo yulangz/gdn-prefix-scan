@@ -1,0 +1,16 @@
+GDN Prefix Scan — local release candidate
+
+The project has no verified author attribution or selected project license
+yet. See PROVENANCE.md and docs/origins.csv for file-level provenance.
+
+External dependency references (no external software is bundled):
+
+NVIDIA cuDNN Frontend, NVIDIA CORPORATION & AFFILIATES
+https://github.com/NVIDIA/cudnn-frontend/tree/c77075bc5e7b239fedf8848aa263c5cb738beab4
+Upstream licensing and attribution files: LICENSING.md, LICENSE.txt,
+LICENSE-MIT.txt, NOTICE and THIRD_PARTY_LICENSES.txt. See those files and
+per-file notices in the separately obtained distribution.
+
+NVIDIA CUDA Toolkit, cuDNN, CUTLASS DSL and PyTorch are separately obtained
+dependencies. Retain the notices and license terms accompanying each
+distribution. Dependency names identify compatibility targets only.
