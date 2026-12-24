@@ -1,7 +1,8 @@
 GDN Prefix Scan — local release candidate
 
-The project has no verified author attribution or selected project license
-yet. See PROVENANCE.md and docs/origins.csv for file-level provenance.
+The project is licensed under the Apache License, Version 2.0 (see LICENSE).
+Author attribution remains unverified. See PROVENANCE.md and
+docs/origins.csv for file-level provenance.
 
 External dependency references (no external software is bundled):
 
